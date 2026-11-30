@@ -1,26 +1,22 @@
-<h1 align="center">🔮 ai-orb</h1>
+<h1 align="center">ai-orb</h1>
 
-> Optional [website support widget](./README.widget.md): orb, notification capsule, chat panel and fully configurable localization.
+<p align="center"><strong>简体中文</strong> / <a href="./README.en.md">English</a> / <a href="./README.zh-CN.md">README.zh-CN.md</a></p>
+
+<p align="center">一颗会表态的 AI 助手状态球：在想、干活中、等你回话、好了。零依赖，核心约 7 KB（gzip）。</p>
 
 <p align="center">
-  <strong>一颗会表态的 AI 助手状态球。</strong><br>
-  在想 · 干活中 · 等你回话 · 好了。零依赖，核心约 7 KB（gzip），生灵与 Crystal 皮肤按需加载。
+  <a href="https://www.npmjs.com/package/ai-orb"><img src="https://img.shields.io/npm/v/ai-orb?style=flat&color=ff8a50" alt="npm 版本"></a>
+  <a href="https://bundlephobia.com/package/ai-orb"><img src="https://img.shields.io/bundlephobia/minzip/ai-orb?style=flat&color=ff8a50&label=gzipped" alt="gzip 体积"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat" alt="MIT 许可证"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/npm/v/ai-orb?style=for-the-badge&color=ff8a50" alt="npm">
-  <img src="https://img.shields.io/bundlephobia/minzip/ai-orb?style=for-the-badge&color=ff8a50&label=gzipped" alt="size">
-  <img src="https://img.shields.io/badge/dependencies-0-brightgreen?style=for-the-badge" alt="zero deps">
-  <img src="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge" alt="MIT">
-  <img src="https://img.shields.io/badge/framework-agnostic-8b5cf6?style=for-the-badge" alt="framework agnostic">
+  <strong><a href="https://webkubor.github.io/ai-orb/">在线 Demo</a></strong> · <a href="#30-秒上手">快速上手</a> · <a href="./README.widget.md">网站客服挂件</a> · <a href="LICENSE">MIT</a>
 </p>
 
 <p align="center">
-  <a href="https://webkubor.github.io/ai-orb/"><strong>▶ 在线 Demo</strong></a> ·
-  <a href="./README.en.md">English</a>
+  <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/ai-orb/showcase.webp" width="720" alt="ai-orb 六个状态、三种形态、八色主题一览">
 </p>
-
----
 
 ## 4.0 · Crystal 形态
 
@@ -38,10 +34,6 @@ Crystal 是可选皮肤（gzip 约 3 KB），不加载时核心包一切照旧�
 <p align="center"><sub>8 个物种 · 8 种表情 · 眼睛跟着光标 · 戳一下回弹 · 摸摸冒爱心 —— <a href="https://webkubor.github.io/ai-orb/media/ai-orb-3.mp4">1080p 视频</a> · <a href="https://webkubor.github.io/ai-orb/">在线试玩</a><br>生灵是可选插件，经典的球体形态与六个状态全部保留，见下文。</sub></p>
 
 ## 看一眼就知道它在干嘛
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/ai-orb/showcase.webp" width="720" alt="ai-orb 六个状态 · 三种形态 · 八色主题">
-</p>
 
 | 状态 | 什么时候亮 | 表现 |
 |---|---|---|

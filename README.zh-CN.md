@@ -18,6 +18,7 @@
 
 <p align="center">
   <a href="https://webkubor.github.io/ai-orb/"><strong>▶ 在线 Demo</strong></a> ·
+  <a href="./README.md">主 README</a> ·
   <a href="./README.en.md">English</a>
 </p>
 
