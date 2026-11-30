@@ -1,26 +1,22 @@
-<h1 align="center">🔮 ai-orb</h1>
+<h1 align="center">ai-orb</h1>
 
-> Optional [website support widget](./README.widget.md): orb, notification capsule, chat panel and fully configurable localization.
+<p align="center"><a href="./README.md">简体中文</a> / <strong>English</strong></p>
+
+<p align="center">A tiny orb that shows what your AI assistant is doing: thinking, working, waiting on you, done. Zero deps, ~7 KB gzipped core.</p>
 
 <p align="center">
-  <strong>A tiny orb that shows what your AI assistant is doing.</strong><br>
-  Thinking · working · waiting on you · done. Zero deps, ~7 KB gzipped core, creatures and the Crystal skin are opt-in plugins.
+  <a href="https://www.npmjs.com/package/ai-orb"><img src="https://img.shields.io/npm/v/ai-orb?style=flat&color=ff8a50" alt="npm version"></a>
+  <a href="https://bundlephobia.com/package/ai-orb"><img src="https://img.shields.io/bundlephobia/minzip/ai-orb?style=flat&color=ff8a50&label=gzipped" alt="gzipped size"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat" alt="MIT license"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/npm/v/ai-orb?style=for-the-badge&color=ff8a50" alt="npm">
-  <img src="https://img.shields.io/bundlephobia/minzip/ai-orb?style=for-the-badge&color=ff8a50&label=gzipped" alt="size">
-  <img src="https://img.shields.io/badge/dependencies-0-brightgreen?style=for-the-badge" alt="zero deps">
-  <img src="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge" alt="MIT">
-  <img src="https://img.shields.io/badge/framework-agnostic-8b5cf6?style=for-the-badge" alt="framework agnostic">
+  <strong><a href="https://webkubor.github.io/ai-orb/">Live demo</a></strong> · <a href="./README.widget.md">Website support widget</a> · <a href="LICENSE">MIT</a>
 </p>
 
 <p align="center">
-  <a href="https://webkubor.github.io/ai-orb/"><strong>▶ Live Demo</strong></a> ·
-  <a href="./README.md">中文文档</a>
+  <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/ai-orb/showcase.webp" width="720" alt="ai-orb's six states, three shapes and eight color themes">
 </p>
-
----
 
 ## 4.0 · Crystal skin
 
