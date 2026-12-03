@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://webkubor.github.io/ai-orb/">Live demo</a></strong> · <a href="./README.widget.md">Website support widget</a> · <a href="LICENSE">MIT</a>
+  <strong><a href="https://webkubor.github.io/ai-orb/">Live demo</a></strong> · <a href="#30-second-start">Quick start</a> · <a href="./README.widget.md">Website support widget</a> · <a href="LICENSE">MIT</a>
 </p>
 
 <p align="center">
@@ -34,10 +34,6 @@ Crystal is an opt-in skin (~3 KB gzipped); without it the core is unchanged.</su
 <p align="center"><sub>8 species · 8 moods · eyes follow your cursor · bounce when poked · hearts when petted — <a href="https://webkubor.github.io/ai-orb/media/ai-orb-3.mp4">1080p video</a> · <a href="https://webkubor.github.io/ai-orb/">live demo</a><br>Creatures are an opt-in plugin. The classic orbs and all six states are still here, see below.</sub></p>
 
 ## See it once, you get it
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/ai-orb/showcase.webp" width="720" alt="ai-orb: six states, three shapes, eight themes">
-</p>
 
 | State | When | What it does |
 |---|---|---|
